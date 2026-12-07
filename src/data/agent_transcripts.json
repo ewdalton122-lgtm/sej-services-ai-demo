@@ -1,0 +1,48 @@
+{
+  "source": "Captured from the live SEJ Field Assistant (Agentforce, version 3) in the SEJ demo org. Agent replies are verbatim.",
+  "welcome": "Hi! Tell me about your visit or call, or ask me if anyone at SEJ is already working a company. I'll log it in Salesforce for you.",
+  "flows": [
+    {
+      "id": "visit",
+      "title": "Visit voice note",
+      "rep": "Ben Hollis",
+      "steps": [
+        {"role": "rep", "voice": true, "text": "Just left Tesla in North Charleston. Met with Marcus Webb, he wants us to add day porter coverage at the delivery hub and send the revised 3-building quote by Friday. Follow up Friday."},
+        {"role": "agent", "action": "SEJ Find Customer Record", "text": "Here's your visit summary for review:", "card": {"title": "Review & save", "rows": [["Customer", "Tesla - Southeast Service & Delivery Hubs - North Charleston, SC"], ["Recap", "Met Marcus Webb. He requested adding day porter coverage at the delivery hub and wants a revised 3-building quote sent by Friday."], ["Follow-up", "Friday"], ["Next step", "Send revised 3-building quote with day porter coverage by Friday"]]}, "after": "Save this to Salesforce?"},
+        {"role": "rep", "text": "Yes, save it"},
+        {"role": "agent", "action": "SEJ Log Visit Note", "text": "Visit recap saved to Salesforce for Tesla - Southeast Service & Delivery Hubs: visit note, follow-up task for Friday, and next step on the 3-building quote. Anything else to log or update?"}
+      ],
+      "records": [
+        {"type": "Task", "icon": "call", "title": "Visit recap - Tesla - Southeast Service & Delivery Hubs: Met Marcus Webb", "meta": "Completed · Today · Marcus Webb · Tesla - Nightly Janitorial, 3 Buildings"},
+        {"type": "Task", "icon": "task", "title": "Follow up: Send revised 3-building quote with day porter coverage by Friday", "meta": "Due Fri · High priority · Reminder 8:00 AM"},
+        {"type": "Opportunity", "icon": "opportunity", "title": "Tesla - Nightly Janitorial, 3 Buildings", "meta": "Next Step → Send revised 3-building quote with day porter coverage by Friday"}
+      ]
+    },
+    {
+      "id": "meeting",
+      "title": "Schedule a site walk",
+      "rep": "Ben Hollis",
+      "steps": [
+        {"role": "rep", "voice": true, "text": "Put a site walk on my calendar at Lowcountry Aerospace tomorrow at 2pm for an hour with Laura Kim, cleanroom areas"},
+        {"role": "agent", "action": "SEJ Find Customer Record", "text": "Here's the meeting summary:", "card": {"title": "Add to calendar", "rows": [["Customer", "Lowcountry Aerospace Assembly - Ladson, SC"], ["What", "Site walk with Laura Kim, focus on cleanroom areas"], ["When", "Tomorrow at 2pm"], ["Length", "1 hour"], ["Where", "On site"]]}, "after": "Add this to your calendar?"},
+        {"role": "rep", "text": "Yes"},
+        {"role": "agent", "action": "SEJ Log Event", "text": "Site walk with Laura Kim at Lowcountry Aerospace Assembly is on your calendar for tomorrow at 2pm, 1 hour, focus on cleanroom areas. Anything else to log or set up?"}
+      ],
+      "records": [
+        {"type": "Event", "icon": "event", "title": "Site walk - Lowcountry Aerospace Assembly", "meta": "Tomorrow 2:00 PM – 3:00 PM · Laura Kim · Lowcountry Aero - Cleanroom Support Services"}
+      ]
+    },
+    {
+      "id": "guard",
+      "title": "\"Is anyone working…?\"",
+      "rep": "Paul Morrison",
+      "steps": [
+        {"role": "rep", "voice": true, "text": "Paul here. Is anyone at SEJ already working Palmetto Logistics? I was about to email Tyler Grant there."},
+        {"role": "agent", "action": "SEJ Check Prior Outreach", "guard": true, "text": "Yes, Ben Hollis is already working Palmetto Logistics. He had a site walk there on 11/28/2026 for floor care and called them on 11/12/2026. Please coordinate with Ben before reaching out to Tyler Grant. Anything else you need checked?"}
+      ],
+      "records": [
+        {"type": "Guardrail", "icon": "shield", "title": "Prior outreach found · palmettologistics.com", "meta": "Owner of record: Ben Hollis · 2 touches in 90 days · Tyler Grant suppressed from Engage"}
+      ]
+    }
+  ]
+}

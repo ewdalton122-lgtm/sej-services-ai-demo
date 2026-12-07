@@ -1,0 +1,981 @@
+{
+ "generatedAt": "2026-12-07",
+ "reps": [
+  "Ben Hollis",
+  "Paul Morrison",
+  "Gloria Barnes",
+  "Lamar Smith",
+  "Melissa Wood",
+  "Ralph Clark"
+ ],
+ "weeks": [
+  "Nov 2",
+  "Nov 9",
+  "Nov 16",
+  "Nov 23",
+  "Nov 30",
+  "Dec 7"
+ ],
+ "heatmap": {
+  "Ben Hollis": [
+   2,
+   3,
+   2,
+   2,
+   3,
+   1
+  ],
+  "Paul Morrison": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "Gloria Barnes": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Lamar Smith": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "Melissa Wood": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "Ralph Clark": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "accounts": [
+  {
+   "name": "Berkeley County Schools",
+   "industry": "Education",
+   "city": "Moncks Corner, SC",
+   "owner": "Lamar Smith",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-11-29"
+  },
+  {
+   "name": "Carolina Coastal Medical",
+   "industry": "Healthcare",
+   "city": "Mount Pleasant, SC",
+   "owner": "Ben Hollis",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-11-15"
+  },
+  {
+   "name": "Coastal Office Park",
+   "industry": "Real Estate",
+   "city": "Savannah, GA",
+   "owner": "Melissa Wood",
+   "type": "Customer - Direct",
+   "priorOutreach": true,
+   "lastTouch": "2026-11-24"
+  },
+  {
+   "name": "Lowcountry Aerospace Assembly",
+   "industry": "Aerospace",
+   "city": "Ladson, SC",
+   "owner": "Ben Hollis",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-12-08"
+  },
+  {
+   "name": "Mt. Pleasant Community Church",
+   "industry": "Nonprofit",
+   "city": "Mount Pleasant, SC",
+   "owner": "Paul Morrison",
+   "type": "Customer - Direct",
+   "priorOutreach": false,
+   "lastTouch": null
+  },
+  {
+   "name": "Palmetto Logistics DC",
+   "industry": "Transportation",
+   "city": "Summerville, SC",
+   "owner": "Ben Hollis",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-11-28"
+  },
+  {
+   "name": "Peach State Cold Storage",
+   "industry": "Distribution",
+   "city": "Atlanta, GA",
+   "owner": "Ralph Clark",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-10-27"
+  },
+  {
+   "name": "Summerville Manufacturing Co.",
+   "industry": "Manufacturing",
+   "city": "Summerville, SC",
+   "owner": "Paul Morrison",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-12-04"
+  },
+  {
+   "name": "Tesla - Southeast Service & Delivery Hubs",
+   "industry": "Automotive",
+   "city": "North Charleston, SC",
+   "owner": "Ben Hollis",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-12-11"
+  },
+  {
+   "name": "Trident Distribution",
+   "industry": "Distribution",
+   "city": "Charlotte, NC",
+   "owner": "Gloria Barnes",
+   "type": "Prospect",
+   "priorOutreach": true,
+   "lastTouch": "2026-11-02"
+  }
+ ],
+ "opportunities": [
+  {
+   "name": "Lowcountry Aero - Cleanroom Support Services",
+   "account": "Lowcountry Aerospace Assembly",
+   "stage": "Negotiation",
+   "amount": 620000,
+   "close": "2026-12-21",
+   "owner": "Ben Hollis",
+   "nextStep": "Redlines back from legal",
+   "lastActivity": "2026-12-08",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": -1
+  },
+  {
+   "name": "Tesla - Nightly Janitorial, 3 Buildings",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "stage": "Proposal/Quote",
+   "amount": 480000,
+   "close": "2026-12-28",
+   "owner": "Ben Hollis",
+   "nextStep": "Send revised 3-building quote with day porter coverage by Friday",
+   "lastActivity": "2026-12-07",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": 0
+  },
+  {
+   "name": "Carolina Coastal - EVS Supplemental Staffing",
+   "account": "Carolina Coastal Medical",
+   "stage": "Discovery",
+   "amount": 340000,
+   "close": "2027-01-21",
+   "owner": "Ben Hollis",
+   "nextStep": "Follow up on staffing model",
+   "lastActivity": "2026-11-15",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": 22
+  },
+  {
+   "name": "Palmetto Logistics - DC Floor Care Program",
+   "account": "Palmetto Logistics DC",
+   "stage": "Proposal/Quote",
+   "amount": 210000,
+   "close": "2027-01-06",
+   "owner": "Ben Hollis",
+   "nextStep": "Present floor care proposal after site walk",
+   "lastActivity": "2026-11-28",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": 9
+  },
+  {
+   "name": "Summerville Mfg - Production Floor Sanitation",
+   "account": "Summerville Manufacturing Co.",
+   "stage": "Negotiation",
+   "amount": 185000,
+   "close": "2026-12-25",
+   "owner": "Paul Morrison",
+   "nextStep": "Final pricing call",
+   "lastActivity": "2026-12-04",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": 3
+  },
+  {
+   "name": "Tesla - Day Porter Expansion",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "stage": "Discovery",
+   "amount": 165000,
+   "close": "2027-02-05",
+   "owner": "Ben Hollis",
+   "nextStep": "Scope day porter coverage for delivery hub",
+   "lastActivity": null,
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": null
+  },
+  {
+   "name": "Berkeley County Schools - Summer Deep Clean",
+   "account": "Berkeley County Schools",
+   "stage": "Proposal/Quote",
+   "amount": 140000,
+   "close": "2027-01-16",
+   "owner": "Lamar Smith",
+   "nextStep": "Board approval in January",
+   "lastActivity": "2026-11-29",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": 8
+  },
+  {
+   "name": "Coastal Office Park - Janitorial Renewal",
+   "account": "Coastal Office Park",
+   "stage": "Closed Won",
+   "amount": 120000,
+   "close": "2026-12-02",
+   "owner": "Melissa Wood",
+   "nextStep": null,
+   "lastActivity": null,
+   "closed": true,
+   "won": true,
+   "daysSinceTouch": null
+  },
+  {
+   "name": "Trident Distribution - Warehouse Cleaning",
+   "account": "Trident Distribution",
+   "stage": "Qualification",
+   "amount": 95000,
+   "close": "2027-02-20",
+   "owner": "Gloria Barnes",
+   "nextStep": null,
+   "lastActivity": "2026-11-02",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": 35
+  },
+  {
+   "name": "Peach State Cold - Freezer Sanitation",
+   "account": "Peach State Cold Storage",
+   "stage": "Discovery",
+   "amount": 78000,
+   "close": "2027-01-26",
+   "owner": "Ralph Clark",
+   "nextStep": null,
+   "lastActivity": "2026-10-27",
+   "closed": false,
+   "won": false,
+   "daysSinceTouch": 41
+  },
+  {
+   "name": "Mt. Pleasant Church - Weekly Cleaning",
+   "account": "Mt. Pleasant Community Church",
+   "stage": "Closed Won",
+   "amount": 36000,
+   "close": "2026-11-27",
+   "owner": "Paul Morrison",
+   "nextStep": null,
+   "lastActivity": null,
+   "closed": true,
+   "won": true,
+   "daysSinceTouch": null
+  }
+ ],
+ "pipelineByStage": [
+  {
+   "stage": "Qualification",
+   "count": 1,
+   "amount": 95000
+  },
+  {
+   "stage": "Discovery",
+   "count": 3,
+   "amount": 583000
+  },
+  {
+   "stage": "Proposal/Quote",
+   "count": 3,
+   "amount": 830000
+  },
+  {
+   "stage": "Negotiation",
+   "count": 2,
+   "amount": 805000
+  },
+  {
+   "stage": "Closed Won",
+   "count": 2,
+   "amount": 156000
+  }
+ ],
+ "openPipeline": 2313000,
+ "wonThisMonth": 156000,
+ "atRisk": [
+  "Carolina Coastal - EVS Supplemental Staffing",
+  "Tesla - Day Porter Expansion",
+  "Trident Distribution - Warehouse Cleaning",
+  "Peach State Cold - Freezer Sanitation"
+ ],
+ "activities": [
+  {
+   "date": "2026-12-08",
+   "rep": "Ben Hollis",
+   "kind": "Meeting",
+   "subject": "Site walk - Lowcountry Aerospace Assembly",
+   "who": "Laura Kim",
+   "account": "Lowcountry Aerospace Assembly",
+   "future": true
+  },
+  {
+   "date": "2026-12-07",
+   "rep": "Ben Hollis",
+   "kind": "Visit",
+   "subject": "Visit recap - Tesla - Southeast Service & Delivery Hubs: Met Marcus Webb",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": true
+  },
+  {
+   "date": "2026-12-05",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Check-in with Marcus Webb",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-12-04",
+   "rep": "Paul Morrison",
+   "kind": "Email",
+   "subject": "Final pricing sent - Summerville Mfg",
+   "who": "Joe Ruiz",
+   "account": "Summerville Manufacturing Co.",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-12-03",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Redline review with Laura Kim",
+   "who": "Laura Kim",
+   "account": "Lowcountry Aerospace Assembly",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-12-01",
+   "rep": "Ben Hollis",
+   "kind": "Email",
+   "subject": "Revised proposal + references sent",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-29",
+   "rep": "Lamar Smith",
+   "kind": "Email",
+   "subject": "Proposal sent - Berkeley County Schools",
+   "who": "Mark Ellis",
+   "account": "Berkeley County Schools",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-28",
+   "rep": "Ben Hollis",
+   "kind": "Meeting",
+   "subject": "Site walk - Palmetto Logistics DC floor care",
+   "who": "Greg Fowler",
+   "account": "Palmetto Logistics DC",
+   "future": false
+  },
+  {
+   "date": "2026-11-27",
+   "rep": "Lamar Smith",
+   "kind": "Call",
+   "subject": "Summer deep clean scope call",
+   "who": "Mark Ellis",
+   "account": "Berkeley County Schools",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-25",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Pricing follow-up with Dana Ortiz",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-24",
+   "rep": "Melissa Wood",
+   "kind": "Call",
+   "subject": "Renewal signed - Coastal Office Park",
+   "who": "Nina Patel",
+   "account": "Coastal Office Park",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-21",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Contract terms call with procurement",
+   "who": "Priya Desai",
+   "account": "Lowcountry Aerospace Assembly",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-19",
+   "rep": "Paul Morrison",
+   "kind": "Call",
+   "subject": "Pricing discussion - production floor sanitation",
+   "who": "Joe Ruiz",
+   "account": "Summerville Manufacturing Co.",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-17",
+   "rep": "Ben Hollis",
+   "kind": "Meeting",
+   "subject": "Proposal review with Tesla procurement",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "future": false
+  },
+  {
+   "date": "2026-11-15",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Discovery call - EVS supplemental staffing",
+   "who": "Angela Price",
+   "account": "Carolina Coastal Medical",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-12",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Intro call - Palmetto Logistics DC",
+   "who": "Greg Fowler",
+   "account": "Palmetto Logistics DC",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-10",
+   "rep": "Ben Hollis",
+   "kind": "Email",
+   "subject": "Proposal draft v1 sent to Tesla procurement",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-07",
+   "rep": "Ben Hollis",
+   "kind": "Meeting",
+   "subject": "Cleanroom support walkthrough - Lowcountry Aero",
+   "who": "Laura Kim",
+   "account": "Lowcountry Aerospace Assembly",
+   "future": false
+  },
+  {
+   "date": "2026-11-03",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Scope call: 3-building nightly janitorial",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-02",
+   "rep": "Gloria Barnes",
+   "kind": "Call",
+   "subject": "Intro call - Trident Distribution",
+   "who": "Sara Lin",
+   "account": "Trident Distribution",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-10-30",
+   "rep": "Ben Hollis",
+   "kind": "Meeting",
+   "subject": "Site walk - Tesla North Charleston service center",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "future": false
+  },
+  {
+   "date": "2026-10-27",
+   "rep": "Ralph Clark",
+   "kind": "Call",
+   "subject": "Intro call - Peach State Cold Storage",
+   "who": "Will Turner",
+   "account": "Peach State Cold Storage",
+   "viaAgent": false
+  }
+ ],
+ "teslaTimeline": [
+  {
+   "date": "2026-12-07",
+   "rep": "Ben Hollis",
+   "kind": "Visit",
+   "subject": "Visit recap - Tesla - Southeast Service & Delivery Hubs: Met Marcus Webb",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": true
+  },
+  {
+   "date": "2026-12-05",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Check-in with Marcus Webb",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-12-01",
+   "rep": "Ben Hollis",
+   "kind": "Email",
+   "subject": "Revised proposal + references sent",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-25",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Pricing follow-up with Dana Ortiz",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-17",
+   "rep": "Ben Hollis",
+   "kind": "Meeting",
+   "subject": "Proposal review with Tesla procurement",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "future": false
+  },
+  {
+   "date": "2026-11-10",
+   "rep": "Ben Hollis",
+   "kind": "Email",
+   "subject": "Proposal draft v1 sent to Tesla procurement",
+   "who": "Dana Ortiz",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-11-03",
+   "rep": "Ben Hollis",
+   "kind": "Call",
+   "subject": "Scope call: 3-building nightly janitorial",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "viaAgent": false
+  },
+  {
+   "date": "2026-10-30",
+   "rep": "Ben Hollis",
+   "kind": "Meeting",
+   "subject": "Site walk - Tesla North Charleston service center",
+   "who": "Marcus Webb",
+   "account": "Tesla - Southeast Service & Delivery Hubs",
+   "future": false
+  }
+ ],
+ "leads": [
+  {
+   "name": "Alan Brooks",
+   "title": "Facilities Director",
+   "company": "Carolina Coastal Medical",
+   "domain": "carolinacoastalmed.org",
+   "city": "Mount Pleasant, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Ben Hollis",
+   "flagDate": "2026-11-15",
+   "flagSummary": "Ben Hollis - Call - 11/15/2026: Discovery call - EVS supplemental staffing"
+  },
+  {
+   "name": "Kim Tran",
+   "title": "Purchasing Agent",
+   "company": "Carolina Coastal Medical",
+   "domain": "carolinacoastalmed.org",
+   "city": "Charleston, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Ben Hollis",
+   "flagDate": "2026-11-15",
+   "flagSummary": "Ben Hollis - Call - 11/15/2026: Discovery call - EVS supplemental staffing"
+  },
+  {
+   "name": "Monica Reyes",
+   "title": "Facilities Coordinator",
+   "company": "Lowcountry Aerospace Assembly",
+   "domain": "lowcountryaero.com",
+   "city": "Ladson, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Eric Dalton",
+   "flagDate": "2026-12-08",
+   "flagSummary": "Eric Dalton - Meeting - 12/8/2026: Site walk - Lowcountry Aerospace Assembly\nBen Hollis - Call - 12/3/2026: Redline review with Laura Kim\nBen Hollis - Call - 11/21/2026: Contract terms call with procurement\nBen Hollis - Meeting - 11/7/2026: Cleanroom support walkthrough - Lowcountry Aero"
+  },
+  {
+   "name": "Derek Hale",
+   "title": "Maintenance Manager",
+   "company": "Lowcountry Aerospace Assembly",
+   "domain": "lowcountryaero.com",
+   "city": "Ladson, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Eric Dalton",
+   "flagDate": "2026-12-08",
+   "flagSummary": "Eric Dalton - Meeting - 12/8/2026: Site walk - Lowcountry Aerospace Assembly\nBen Hollis - Call - 12/3/2026: Redline review with Laura Kim\nBen Hollis - Call - 11/21/2026: Contract terms call with procurement\nBen Hollis - Meeting - 11/7/2026: Cleanroom support walkthrough - Lowcountry Aero"
+  },
+  {
+   "name": "Tyler Grant",
+   "title": "Site Manager",
+   "company": "Palmetto Logistics",
+   "domain": "palmettologistics.com",
+   "city": "Summerville, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Ben Hollis",
+   "flagDate": "2026-11-28",
+   "flagSummary": "Ben Hollis - Meeting - 11/28/2026: Site walk - Palmetto Logistics DC floor care\nBen Hollis - Call - 11/12/2026: Intro call - Palmetto Logistics DC"
+  },
+  {
+   "name": "Rita Sams",
+   "title": "Purchasing Manager",
+   "company": "Palmetto Logistics",
+   "domain": "palmettologistics.com",
+   "city": "Summerville, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Ben Hollis",
+   "flagDate": "2026-11-28",
+   "flagSummary": "Ben Hollis - Meeting - 11/28/2026: Site walk - Palmetto Logistics DC floor care\nBen Hollis - Call - 11/12/2026: Intro call - Palmetto Logistics DC"
+  },
+  {
+   "name": "Marcus Webb",
+   "title": "Regional Facilities Manager",
+   "company": "Tesla",
+   "domain": "tesla.com",
+   "city": "North Charleston, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Eric Dalton",
+   "flagDate": "2026-12-11",
+   "flagSummary": "Eric Dalton - Call - 12/11/2026: Follow up: Send revised 3-building quote with day porter coverage by Friday\nEric Dalton - Call - 12/7/2026: Visit recap - Tesla - Southeast Service & Delivery Hubs: Met Marcus Webb\nBen Hollis - Call - 12/5/2026: Check-in with Marcus Webb\nBen Hollis - Email - 12/1/2026: Revised proposal + references sent\nBen Hollis - Call - 11/25/2026: Pricing follow-up with Dana Ortiz\n+4 more touches"
+  },
+  {
+   "name": "Elena Ruiz",
+   "title": "Workplace Experience Manager",
+   "company": "Tesla",
+   "domain": "tesla.com",
+   "city": "Atlanta, GA",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Eric Dalton",
+   "flagDate": "2026-12-11",
+   "flagSummary": "Eric Dalton - Call - 12/11/2026: Follow up: Send revised 3-building quote with day porter coverage by Friday\nEric Dalton - Call - 12/7/2026: Visit recap - Tesla - Southeast Service & Delivery Hubs: Met Marcus Webb\nBen Hollis - Call - 12/5/2026: Check-in with Marcus Webb\nBen Hollis - Email - 12/1/2026: Revised proposal + references sent\nBen Hollis - Call - 11/25/2026: Pricing follow-up with Dana Ortiz\n+4 more touches"
+  },
+  {
+   "name": "Brian Cho",
+   "title": "Facilities Supervisor",
+   "company": "Tesla",
+   "domain": "tesla.com",
+   "city": "Ladson, SC",
+   "owner": "Paul Morrison",
+   "flagged": true,
+   "flagOwner": "Eric Dalton",
+   "flagDate": "2026-12-11",
+   "flagSummary": "Eric Dalton - Call - 12/11/2026: Follow up: Send revised 3-building quote with day porter coverage by Friday\nEric Dalton - Call - 12/7/2026: Visit recap - Tesla - Southeast Service & Delivery Hubs: Met Marcus Webb\nBen Hollis - Call - 12/5/2026: Check-in with Marcus Webb\nBen Hollis - Email - 12/1/2026: Revised proposal + references sent\nBen Hollis - Call - 11/25/2026: Pricing follow-up with Dana Ortiz\n+4 more touches"
+  },
+  {
+   "name": "Fiona Grant",
+   "title": "Station Manager",
+   "company": "Atlantic Aviation Services",
+   "domain": "atlanticaviation-demo.com",
+   "city": "Charleston, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Kyle Mason",
+   "title": "Tenant Services Manager",
+   "company": "Augusta Industrial Park",
+   "domain": "augustaindpark.com",
+   "city": "Augusta, GA",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Holly Price",
+   "title": "Plant Manager",
+   "company": "Blue Ridge Bottling",
+   "domain": "blueridgebottling.com",
+   "city": "Greenville, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Ian Baker",
+   "title": "Plant Engineer",
+   "company": "Carolina Packaging Solutions",
+   "domain": "carolinapackaging-demo.com",
+   "city": "Florence, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Scott Bennett",
+   "title": "Terminal Ops Manager",
+   "company": "Charleston Port Freight",
+   "domain": "chsportfreight.com",
+   "city": "Charleston, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Megan Ross",
+   "title": "Building Manager",
+   "company": "Charleston Tech Center",
+   "domain": "chstechcenter.com",
+   "city": "Charleston, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Chris Dunn",
+   "title": "Facilities Manager",
+   "company": "Coastal Carolina Credit Union",
+   "domain": "cccu-demo.org",
+   "city": "Myrtle Beach, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Hannah Lee",
+   "title": "Practice Administrator",
+   "company": "Coastal Pediatrics Network",
+   "domain": "coastalpeds-demo.com",
+   "city": "Bluffton, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Julia Stone",
+   "title": "Facilities Coordinator",
+   "company": "First Baptist Summerville",
+   "domain": "fbcsummerville.org",
+   "city": "Summerville, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Karen Webb",
+   "title": "Director of Operations",
+   "company": "Grand Strand Hospitality",
+   "domain": "grandstrandhosp.com",
+   "city": "Myrtle Beach, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "George Park",
+   "title": "Property Manager",
+   "company": "Greenville Office Tower",
+   "domain": "gvlofficetower.com",
+   "city": "Greenville, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Laura Vance",
+   "title": "Director of Facilities",
+   "company": "Hilton Head Resort Group",
+   "domain": "hhiresortgroup.com",
+   "city": "Hilton Head, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Tina Fields",
+   "title": "Site Lead",
+   "company": "Lake Murray Data Center",
+   "domain": "lakemurraydc.com",
+   "city": "Lexington, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Victor Chen",
+   "title": "GM",
+   "company": "Lowcountry Cold Chain",
+   "domain": "lowcountrycoldchain.com",
+   "city": "North Charleston, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Omar Haddad",
+   "title": "Director of Environmental Services",
+   "company": "Magnolia Senior Living",
+   "domain": "magnoliaseniorliving.com",
+   "city": "Columbia, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Ethan Cole",
+   "title": "DC Manager",
+   "company": "Midlands Distribution Co.",
+   "domain": "midlandsdist.com",
+   "city": "West Columbia, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Rachel Ward",
+   "title": "Operations Manager",
+   "company": "Piedmont Plastics Group",
+   "domain": "piedmontplastics-demo.com",
+   "city": "Rock Hill, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Paula Greer",
+   "title": "VP Operations",
+   "company": "Sandhills Community College",
+   "domain": "sandhillscc-demo.edu",
+   "city": "Pinehurst, NC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Jason Myers",
+   "title": "EHS Director",
+   "company": "Savannah Steel Works",
+   "domain": "savannahsteelworks.com",
+   "city": "Savannah, GA",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Luis Ortega",
+   "title": "Facility Manager",
+   "company": "Southern Fulfillment Partners",
+   "domain": "southernfulfillment.com",
+   "city": "Duncan, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  },
+  {
+   "name": "Andrea Long",
+   "title": "Property Manager",
+   "company": "Upstate Medical Plaza",
+   "domain": "upstatemedplaza.com",
+   "city": "Spartanburg, SC",
+   "owner": "Paul Morrison",
+   "flagged": false,
+   "flagOwner": null,
+   "flagDate": null,
+   "flagSummary": null
+  }
+ ],
+ "leadStats": {
+  "total": 30,
+  "flagged": 9
+ }
+}
